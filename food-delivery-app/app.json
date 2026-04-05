@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "FoodDash",
+    "slug": "food-delivery-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FF6B35"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fooddash.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "FoodDash needs your location to find nearby restaurants and track your delivery."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FF6B35"
+      },
+      "package": "com.fooddash.app",
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "FoodDash needs your location to find nearby restaurants."
+        }
+      ]
+    ]
+  }
+}
